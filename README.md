@@ -21,7 +21,7 @@ BrainrotBlocker modifies your `/etc/hosts` file and leverages Linux file immutab
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/BrainRotBlocker.git
+   git clone https://github.com/skrimby1/BrainRotBlocker.git
    cd BrainRotBlocker
    ```
 2. Make the script executable:
